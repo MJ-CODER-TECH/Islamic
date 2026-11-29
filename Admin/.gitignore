@@ -9,7 +9,7 @@ node_modules/
 *.key
 
 # logs
-logs/
+/logs/
 src/logs/*
 !src/logs/.gitkeep
 *.log

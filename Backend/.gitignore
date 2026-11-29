@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# logs
+logs/
+src/logs/*
+!src/logs/.gitkeep
+*.log
+
+# uploads (user generated content)
+uploads/*
+!uploads/.gitkeep
+
+# test / coverage
+coverage/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

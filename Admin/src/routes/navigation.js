@@ -1,0 +1,132 @@
+import {
+  LayoutDashboard,
+  BookOpen,
+  BookMarked,
+  Mic2,
+  Music2,
+  Newspaper,
+  CalendarDays,
+  Images,
+  Megaphone,
+  Info,
+  Target,
+  Users2,
+  Building2,
+  PhoneCall,
+  Smartphone,
+  Settings2,
+  Download,
+  BellRing,
+  Home,
+  LayoutList,
+  Menu as MenuIcon,
+  PanelBottom,
+  Search,
+  ShieldCheck,
+  ScrollText,
+  Cog,
+  UserCog,
+} from "lucide-react";
+
+/** Sidebar information architecture (single source of truth). */
+export const navSections = [
+  {
+    title: "Dashboard",
+    items: [{ label: "Dashboard", to: "/dashboard", icon: LayoutDashboard }],
+  },
+  {
+    title: "Content Management",
+    items: [
+      { label: "Quran", to: "/quran", icon: BookOpen },
+      { label: "Books", to: "/books", icon: BookOpen },
+      { label: "Islamic Content", to: "/content", icon: BookMarked },
+      { label: "Lectures", to: "/lectures", icon: Mic2 },
+      { label: "Audio", to: "/media/audio", icon: Music2 },
+      { label: "News & Updates", to: "/news", icon: Newspaper },
+      { label: "Events & Programs", to: "/events", icon: CalendarDays },
+      { label: "Media Gallery", to: "/media", icon: Images, end: true },
+      { label: "Announcements", to: "/announcements", icon: Megaphone },
+    ],
+  },
+  {
+    title: "Organization",
+    items: [
+      { label: "About Us", to: "/organization/about", icon: Info },
+      { label: "Mission & Vision", to: "/organization/mission", icon: Target },
+      { label: "Leadership", to: "/organization/leadership", icon: Users2 },
+      { label: "Centers / Branches", to: "/organization/centers", icon: Building2 },
+      { label: "Contact Information", to: "/organization/contact", icon: PhoneCall },
+    ],
+  },
+  {
+    title: "App Management",
+    items: [
+      { label: "App Content", to: "/app/content", icon: Smartphone },
+      { label: "App Settings", to: "/app/settings", icon: Settings2 },
+      { label: "App Downloads", to: "/app/downloads", icon: Download },
+      { label: "App Notifications", to: "/app/notifications", icon: BellRing },
+    ],
+  },
+  {
+    title: "Website Management",
+    items: [
+      { label: "Homepage", to: "/website/homepage", icon: Home },
+      { label: "Website Sections", to: "/website/sections", icon: LayoutList },
+      { label: "Navigation", to: "/website/navigation", icon: MenuIcon },
+      { label: "Footer", to: "/website/footer", icon: PanelBottom },
+      { label: "SEO Settings", to: "/website/seo", icon: Search },
+    ],
+  },
+  {
+    title: "System",
+    items: [
+      { label: "Users & Admins", to: "/users", icon: UserCog },
+      { label: "Roles & Permissions", to: "/roles", icon: ShieldCheck },
+      { label: "Activity Logs", to: "/activity-logs", icon: ScrollText },
+      { label: "Settings", to: "/settings", icon: Cog },
+    ],
+  },
+];
+
+/** Flat map used by breadcrumbs and global search. */
+export const flatNav = navSections.flatMap((s) =>
+  s.items.map((i) => ({ ...i, section: s.title }))
+);
+
+export const BREADCRUMB_LABELS = {
+  dashboard: "Dashboard",
+  quran: "Quran",
+  surahs: "Surahs",
+  pdf: "PDF Management",
+  content: "Islamic Content",
+  lectures: "Lectures",
+  news: "News & Updates",
+  events: "Events & Programs",
+  media: "Media Gallery",
+  photos: "Photos",
+  videos: "Videos",
+  audio: "Audio",
+  announcements: "Announcements",
+  organization: "Organization",
+  about: "About Us",
+  mission: "Mission",
+  vision: "Vision",
+  values: "Values",
+  leadership: "Leadership",
+  centers: "Centers / Branches",
+  contact: "Contact Information",
+  website: "Website",
+  homepage: "Homepage",
+  navigation: "Navigation",
+  footer: "Footer",
+  seo: "SEO Settings",
+  sections: "Website Sections",
+  app: "Mobile App",
+  settings: "Settings",
+  notifications: "Notifications",
+  downloads: "Downloads",
+  users: "Users & Admins",
+  roles: "Roles & Permissions",
+  "activity-logs": "Activity Logs",
+  new: "Create",
+};

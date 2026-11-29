@@ -1,0 +1,417 @@
+{
+  "audio_id": "c1c52cd024ef4460a467bdef585cbf65",
+  "segments": [
+    {
+      "segment": 1,
+      "time_from": 0.08,
+      "time_to": 5.895,
+      "ref_from": "",
+      "ref_to": "",
+      "matched_text": "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيم",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "kind": "special",
+      "special_type": "Basmala",
+      "error": null,
+      "words": [
+        {
+          "location": "0:0:1",
+          "start": 0.32,
+          "end": 0.87,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "0:0:2",
+          "start": 0.87,
+          "end": 1.64,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "0:0:3",
+          "start": 1.64,
+          "end": 2.77,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "0:0:4",
+          "start": 2.77,
+          "end": 5.65,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        }
+      ]
+    },
+    {
+      "segment": 2,
+      "time_from": 5.925,
+      "time_to": 13.615,
+      "ref_from": "2:1:1",
+      "ref_to": "2:1:1",
+      "matched_text": "الٓمٓ",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "kind": "quran",
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "location": "2:1:1",
+          "start": 0.16,
+          "end": 7.53,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        }
+      ]
+    },
+    {
+      "segment": 3,
+      "time_from": 13.645,
+      "time_to": 18.525,
+      "ref_from": "2:2:1",
+      "ref_to": "2:2:5",
+      "matched_text": "ذَٰلِكَ ٱلْكِتَـٰبُ لَا رَيْبَ فِيهِ",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "kind": "quran",
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "location": "2:2:1",
+          "start": 0.12,
+          "end": 0.92,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:2:2",
+          "start": 0.92,
+          "end": 1.87,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:2:3",
+          "start": 1.87,
+          "end": 2.25,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:2:4",
+          "start": 2.25,
+          "end": 2.77,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:2:5",
+          "start": 2.77,
+          "end": 4.65,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        }
+      ]
+    },
+    {
+      "segment": 4,
+      "time_from": 18.555,
+      "time_to": 22.565,
+      "ref_from": "2:2:6",
+      "ref_to": "2:2:7",
+      "matched_text": "هُدًى لِّلْمُتَّقِينَ",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "kind": "quran",
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "location": "2:2:6",
+          "start": 0.1,
+          "end": 0.43,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:2:7",
+          "start": 0.43,
+          "end": 3.94,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        }
+      ]
+    },
+    {
+      "segment": 5,
+      "time_from": 22.595,
+      "time_to": 33.865,
+      "ref_from": "2:3:1",
+      "ref_to": "2:3:8",
+      "matched_text": "ٱلَّذِينَ يُؤْمِنُونَ بِٱلْغَيْبِ وَيُقِيمُونَ ٱلصَّلَوٰةَ وَمِمَّا رَزَقْنَـٰهُمْ يُنفِقُونَ",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "kind": "quran",
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "location": "2:3:1",
+          "start": 0.07,
+          "end": 1.11,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:3:2",
+          "start": 1.11,
+          "end": 2.16,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:3:3",
+          "start": 2.16,
+          "end": 3.1,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:3:4",
+          "start": 3.1,
+          "end": 4.27,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:3:5",
+          "start": 4.27,
+          "end": 5.21,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:3:6",
+          "start": 5.21,
+          "end": 6.65,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:3:7",
+          "start": 6.65,
+          "end": 7.97,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:3:8",
+          "start": 7.97,
+          "end": 11.12,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        }
+      ]
+    },
+    {
+      "segment": 6,
+      "time_from": 33.895,
+      "time_to": 49.655,
+      "ref_from": "2:4:1",
+      "ref_to": "2:4:12",
+      "matched_text": "وَٱلَّذِينَ يُؤْمِنُونَ بِمَآ أُنزِلَ إِلَيْكَ وَمَآ أُنزِلَ مِن قَبْلِكَ وَبِٱلْـَٔاخِرَةِ هُمْ يُوقِنُونَ",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "kind": "quran",
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "location": "2:4:1",
+          "start": 0.15,
+          "end": 1.27,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:2",
+          "start": 1.27,
+          "end": 2.3,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:3",
+          "start": 2.3,
+          "end": 4.02,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:4",
+          "start": 4.02,
+          "end": 5.36,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:5",
+          "start": 5.36,
+          "end": 6.1,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:6",
+          "start": 6.1,
+          "end": 7.83,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:7",
+          "start": 7.83,
+          "end": 9.11,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:8",
+          "start": 9.11,
+          "end": 9.95,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:9",
+          "start": 9.95,
+          "end": 10.77,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:10",
+          "start": 10.77,
+          "end": 12.21,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:11",
+          "start": 12.21,
+          "end": 12.56,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:4:12",
+          "start": 12.56,
+          "end": 15.64,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        }
+      ]
+    },
+    {
+      "segment": 7,
+      "time_from": 49.685,
+      "time_to": 61.06,
+      "ref_from": "2:5:1",
+      "ref_to": "2:5:8",
+      "matched_text": "أُو۟لَـٰٓئِكَ عَلَىٰ هُدًى مِّن رَّبِّهِمْ وَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+      "confidence": 1.0,
+      "has_missing_words": false,
+      "has_repeated_words": false,
+      "kind": "quran",
+      "special_type": null,
+      "error": null,
+      "words": [
+        {
+          "location": "2:5:1",
+          "start": 0.15,
+          "end": 2.66,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:5:2",
+          "start": 2.66,
+          "end": 3.18,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:5:3",
+          "start": 3.18,
+          "end": 4.28,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:5:4",
+          "start": 4.28,
+          "end": 4.39,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:5:5",
+          "start": 4.39,
+          "end": 5.59,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:5:6",
+          "start": 5.59,
+          "end": 8.11,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:5:7",
+          "start": 8.11,
+          "end": 8.47,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        },
+        {
+          "location": "2:5:8",
+          "start": 8.47,
+          "end": 11.09,
+          "timing_support": "individual",
+          "timing_kind": "native"
+        }
+      ]
+    }
+  ],
+  "device": "GPU",
+  "license": "qua-dataset-1.0",
+  "_meta": {
+    "schema_version": 2,
+    "reference_id": "qul-text-qpc-hafs-312",
+    "reference_riwayah": "hafs",
+    "recitation_riwayah": "hafs",
+    "output_edition_id": "qul-text-qpc-hafs-312",
+    "output_riwayah": "hafs",
+    "projection_id": null,
+    "projection_sha256": null,
+    "requested_model": "Base",
+    "effective_model": "Base",
+    "runtime": {
+      "processing_seconds": 1.1360478401184082,
+      "queue_seconds": 2.7835799868917093,
+      "total_seconds": 3.9196278270101175
+    },
+    "license": "qua-dataset-1.0"
+  }
+}

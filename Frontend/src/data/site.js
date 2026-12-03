@@ -5,11 +5,11 @@
 // ─────────────────────────────────────────────────────────────
 
 export const site = {
-  name: 'Sunni Dawate Islami',
-  nameArabic: 'سنی دعوت اسلامی',
+  name: 'Learning Quran',
+  nameArabic: 'تعلم القرآن',
   tagline: 'Connecting Hearts Through Faith and Knowledge',
   description:
-    'Sunni Dawate Islami is an Islamic organization dedicated to sharing authentic Quranic knowledge, facilitating worship, and serving communities through education, outreach and compassion.',
+    'Learning Quran is an Islamic organization dedicated to sharing authentic Quranic knowledge, facilitating worship, and serving communities through education, outreach and compassion.',
   email: 'info@sunnidawateislami.org', // PLACEHOLDER
   phone: '+1 (000) 000-0000', // PLACEHOLDER
   address: '1 Central Avenue, Community District', // PLACEHOLDER
@@ -139,7 +139,7 @@ export const appFeatures = [
   {
     id: 'centers',
     title: 'Find a Center',
-    description: 'Locate Sunni Dawate Islami centers and their services near you.',
+    description: 'Locate Learning Quran centers and their services near you.',
     icon: 'map',
   },
   {

@@ -102,7 +102,7 @@ export function AppPromo() {
             <SectionHeading
               light
               eyebrow="Mobile App"
-              title="The Sunni Dawate Islami App"
+              title="The Learning Quran App"
               description="Your companion for faith — the Quran, prayer times, lectures, events and center services, beautifully organized in one place."
             />
             <ul className="mt-8 grid gap-4 sm:grid-cols-2">
@@ -212,7 +212,7 @@ export function CommunityImpact() {
             align="center"
             eyebrow="Our Community"
             title="A community of knowledge, worship and service"
-            description="Every program at Sunni Dawate Islami is built on three pillars that shape our work together."
+            description="Every program at Learning Quran is built on three pillars that shape our work together."
           />
         </Reveal>
         <div className="mt-14 grid gap-6 md:grid-cols-3">
@@ -316,7 +316,7 @@ export function FinalCTA() {
             id="final-cta"
             className="font-display text-4xl font-semibold leading-tight text-white sm:text-5xl"
           >
-            Stay Connected With <span className="text-gold-300">Sunni Dawate Islami</span>
+            Stay Connected With <span className="text-gold-300">Learning Quran</span>
           </h2>
           <p className="mt-5 text-base leading-relaxed text-white/65">
             Whether you are near a center or across the world, our doors — and our digital home —

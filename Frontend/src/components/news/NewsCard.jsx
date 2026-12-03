@@ -15,7 +15,7 @@ const imageUrl = getImageUrl(article.featuredImage);
 
   const description = article.description || article.excerpt || "";
 
-  const author = article.author || article.authorName || "Sunni Dawate Islami";
+  const author = article.author || article.authorName || "Learning Quran";
 
   const readTime = article.readTime || "";
 

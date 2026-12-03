@@ -1,4 +1,4 @@
-# Sunni Dawate Islami — Admin Panel / CMS (Frontend only)
+# Learning Quran — Admin Panel / CMS (Frontend only)
 
 A production-quality **React + Vite + JavaScript + Tailwind CSS** administration panel that acts as the
 **central content management system** for both the public **website** and the **mobile application**.
@@ -179,6 +179,6 @@ GET|PUT  /settings
 
 ## Placeholder content policy
 
-No real Sunni Dawate Islami leaders, addresses, phone numbers, statistics, history, claims or social
+No real Learning Quran leaders, addresses, phone numbers, statistics, history, claims or social
 media URLs are included. Everything is explicitly labelled placeholder (see `PlaceholderNotice`
 banners) and lives in `src/data/mockData.js` so it can be deleted in one step.

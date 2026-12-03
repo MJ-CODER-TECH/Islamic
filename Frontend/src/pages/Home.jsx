@@ -18,7 +18,7 @@ export default function Home() {
   useSEO({
     title: '',
     description:
-      'Sunni Dawate Islami — Connecting hearts through faith and knowledge. Discover the Quran, lectures, events and community resources.',
+      'Learning Quran — Connecting hearts through faith and knowledge. Discover the Quran, lectures, events and community resources.',
   });
 
   return (

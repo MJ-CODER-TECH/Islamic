@@ -776,7 +776,7 @@ export default function AppContent() {
           <h1 className="text-2xl font-semibold text-slate-900">App Content</h1>
 
           <p className="mt-1 text-sm text-slate-500">
-            Manage the content and sections displayed on the Sunni Dawate Islami
+            Manage the content and sections displayed on the Learning Quran
             mobile app.
           </p>
         </div>

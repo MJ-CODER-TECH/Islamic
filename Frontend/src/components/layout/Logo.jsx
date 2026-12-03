@@ -18,7 +18,7 @@ export function LogoMark({ className }) {
 
 export default function Logo({ light = false, className }) {
   return (
-    <Link to="/" className={cn('group flex items-center gap-3', className)} aria-label="Sunni Dawate Islami — Home">
+    <Link to="/" className={cn('group flex items-center gap-3', className)} aria-label="Learning Quran — Home">
       <LogoMark className="transition-transform duration-300 group-hover:scale-105" />
       <span className="flex flex-col leading-tight">
         <span
@@ -27,10 +27,10 @@ export default function Logo({ light = false, className }) {
             light ? 'text-white' : 'text-ink'
           )}
         >
-          Sunni Dawate Islami
+          Learning Quran
         </span>
         <span className={cn('font-arabic text-sm', light ? 'text-white/60' : 'text-muted')} dir="rtl" lang="ar">
-          سنی دعوت اسلامی
+          تعلم القرآن
         </span>
       </span>
     </Link>

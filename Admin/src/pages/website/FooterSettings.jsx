@@ -346,7 +346,7 @@ export function FooterSettings() {
                 type="text"
                 value={footer.copyrightText}
                 onChange={(e) => setField("copyrightText", e.target.value)}
-                placeholder="© 2026 Sunni Dawate Islami. All rights reserved."
+                placeholder="© 2026 Learning Quran. All rights reserved."
                 className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 outline-none transition focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100"
               />
             </div>

@@ -13,7 +13,7 @@ export function AuthLayout({ title, description, children, footer }) {
             </svg>
           </span>
           <div>
-            <p className="text-base font-semibold text-white">Sunni Dawate Islami</p>
+            <p className="text-base font-semibold text-white">Learning Quran</p>
             <p className="text-xs text-emerald-100/70">Central Admin Panel</p>
           </div>
         </div>
@@ -54,7 +54,7 @@ export function AuthLayout({ title, description, children, footer }) {
               </svg>
             </span>
             <div>
-              <p className="text-sm font-semibold text-forest-900">Sunni Dawate Islami</p>
+              <p className="text-sm font-semibold text-forest-900">Learning Quran</p>
               <p className="text-[11px] text-slate-500">Central Admin Panel</p>
             </div>
           </div>

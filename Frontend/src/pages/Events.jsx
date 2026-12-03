@@ -21,7 +21,7 @@ export default function Events() {
   useSEO({
     title: 'Events',
     description:
-      'Upcoming and past events at Sunni Dawate Islami — conferences, classes, community gatherings and spiritual programs.',
+      'Upcoming and past events at Learning Quran — conferences, classes, community gatherings and spiritual programs.',
   });
 
   const [status, setStatus] = useState('upcoming');

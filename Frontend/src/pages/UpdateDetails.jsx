@@ -87,7 +87,7 @@ const getAuthor = (article) => {
   return (
     article?.author ||
     article?.createdBy?.name ||
-    "Sunni Dawate Islami"
+    "Learning Quran"
   );
 };
 
@@ -335,7 +335,7 @@ export default function UpdateDetails() {
 
     description:
       article?.excerpt ||
-      "Article from Sunni Dawate Islami.",
+      "Article from Learning Quran.",
   });
 
   /* ----------------------------------------------------------

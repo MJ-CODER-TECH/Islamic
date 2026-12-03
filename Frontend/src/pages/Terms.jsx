@@ -5,7 +5,7 @@ const sections = [
   {
     title: '1. Acceptance of terms',
     body: [
-      'By accessing the Sunni Dawate Islami website or mobile application, you agree to be bound by these Terms & Conditions. If you do not agree with any part of these terms, please do not use the platform.',
+      'By accessing the Learning Quran website or mobile application, you agree to be bound by these Terms & Conditions. If you do not agree with any part of these terms, please do not use the platform.',
       'These terms are a placeholder and will be finalized by the organization before launch.',
     ],
   },
@@ -43,7 +43,7 @@ const sections = [
   {
     title: '7. Limitation of liability',
     body: [
-      'To the extent permitted by law, Sunni Dawate Islami shall not be liable for any indirect or consequential loss arising from the use of, or inability to use, the platform.',
+      'To the extent permitted by law, Learning Quran shall not be liable for any indirect or consequential loss arising from the use of, or inability to use, the platform.',
     ],
   },
   {
@@ -57,7 +57,7 @@ const sections = [
 export default function Terms() {
   useSEO({
     title: 'Terms & Conditions',
-    description: 'The terms governing the use of the Sunni Dawate Islami website and application.',
+    description: 'The terms governing the use of the Learning Quran website and application.',
   });
 
   return (

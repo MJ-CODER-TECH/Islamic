@@ -69,7 +69,7 @@ export function AboutPreview() {
             <SectionHeading
               eyebrow="Who We Are"
               title="A community rooted in faith, built on knowledge"
-              description="Sunni Dawate Islami was established to make authentic Islamic knowledge accessible to everyone — through the Quran, the sunnah, and sincere service to our communities."
+              description="Learning Quran was established to make authentic Islamic knowledge accessible to everyone — through the Quran, the sunnah, and sincere service to our communities."
             />
 
             <p className="mt-5 leading-relaxed text-muted">

@@ -481,7 +481,7 @@ function QuranReaderModal({ open, onClose }) {
           </p>
 
           <span className="shrink-0 text-xs font-semibold text-muted">
-            SDI Quran
+            Learning Quran
           </span>
         </div>
       </div>

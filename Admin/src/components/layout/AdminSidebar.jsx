@@ -16,7 +16,7 @@ function Brand() {
         </svg>
       </span>
       <div className="min-w-0">
-        <p className="truncate text-sm font-semibold leading-tight text-white">Sunni Dawate Islami</p>
+        <p className="truncate text-sm font-semibold leading-tight text-white">Learning Quran</p>
         <p className="truncate text-[11px] text-emerald-100/70">Central Admin Panel</p>
       </div>
     </div>

@@ -306,7 +306,7 @@ export default function BooksPage() {
         <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
           <div>
             <p className="mb-2 text-xs font-semibold uppercase tracking-[0.25em] text-emerald-400">
-              SDI Administration
+              Learning Quran Administration
             </p>
             <h1 className="text-3xl font-bold tracking-tight">Books Library</h1>
             <p className="mt-2 text-sm text-gray-400">

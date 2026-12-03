@@ -167,7 +167,7 @@ export function SeoSettings() {
                 type="text"
                 value={seo.siteName}
                 onChange={(e) => setField("siteName", e.target.value)}
-                placeholder="Sunni Dawate Islami"
+                placeholder="Learning Quran"
                 className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 outline-none transition focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100"
               />
             </div>
@@ -183,7 +183,7 @@ export function SeoSettings() {
                 type="text"
                 value={seo.defaultTitle}
                 onChange={(e) => setField("defaultTitle", e.target.value)}
-                placeholder="Sunni Dawate Islami"
+                placeholder="Learning Quran"
                 className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 outline-none transition focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100"
               />
 
@@ -203,7 +203,7 @@ export function SeoSettings() {
                 type="text"
                 value={seo.titleTemplate}
                 onChange={(e) => setField("titleTemplate", e.target.value)}
-                placeholder="%s | Sunni Dawate Islami"
+                placeholder="%s | Learning Quran"
                 className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-900 outline-none transition focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100"
               />
 

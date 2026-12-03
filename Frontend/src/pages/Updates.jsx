@@ -28,7 +28,7 @@ export default function Updates() {
   useSEO({
     title: 'News & Updates',
     description:
-      'Announcements, articles and reports from Sunni Dawate Islami — organization news, Islamic knowledge and community stories.',
+      'Announcements, articles and reports from Learning Quran — organization news, Islamic knowledge and community stories.',
   });
 
   const [category, setCategory] = useState('All');

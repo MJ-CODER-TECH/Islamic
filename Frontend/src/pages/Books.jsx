@@ -87,7 +87,7 @@ export default function Books() {
           </h1>
 
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/70">
-            Read or download books from Sunni Dawate Islami, and listen to the
+            Read or download books from Learning Quran, and listen to the
             audio editions wherever you are.
           </p>
 

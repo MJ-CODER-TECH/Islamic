@@ -111,13 +111,13 @@ export default function DownloadApp() {
   useSEO({
     title: 'Download the App',
     description:
-      'The official Sunni Dawate Islami app — Quran offline, prayer times, lectures, events and center services on Android and iOS.',
+      'The official Learning Quran app — Quran offline, prayer times, lectures, events and center services on Android and iOS.',
   });
 
   return (
     <>
       <PageHeader
-        title="The Sunni Dawate Islami App"
+        title="The Learning Quran App"
         description="Your everyday companion for faith — the Quran, prayer times, lectures and community, in one beautifully simple app."
       >
         <Breadcrumb items={[{ label: 'Home', to: '/' }, { label: 'Download App' }]} />

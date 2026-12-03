@@ -1,6 +1,6 @@
 /**
  * PLACEHOLDER DATA ONLY.
- * None of the records below represent real Sunni Dawate Islami information.
+ * None of the records below represent real Learning Quran information.
  * They exist purely so the CMS UI can be reviewed before the REST API exists.
  * Delete this file once `VITE_API_BASE_URL` points to the live backend.
  */
@@ -143,7 +143,7 @@ export const appNotifications = [
 ];
 
 export const appSettings = {
-  appName: "Sunni Dawate Islami (placeholder)",
+  appName: "Learning Quran (placeholder)",
   appVersion: "1.0.0",
   minSupportedVersion: "1.0.0",
   forceUpdate: false,
@@ -222,7 +222,7 @@ export const organizationPages = {
 };
 
 export const settings = {
-  general: { organizationName: "Sunni Dawate Islami (placeholder)", logo: null, favicon: null, contactEmail: "placeholder@example.com", phone: "+00 000 000 0000", address: "Placeholder Address Line" },
+  general: { organizationName: "Learning Quran (placeholder)", logo: null, favicon: null, contactEmail: "placeholder@example.com", phone: "+00 000 000 0000", address: "Placeholder Address Line" },
   security: { passwordMinLength: 10, requireSymbols: true, sessionTimeout: 30, twoFactor: false },
   website: { maintenanceMode: false, commentsEnabled: false, defaultLanguage: "English" },
   social: { facebook: "", instagram: "", youtube: "", x: "", whatsapp: "", telegram: "" },

@@ -5,7 +5,7 @@ const sections = [
   {
     title: '1. Introduction',
     body: [
-      'This Privacy Policy explains how Sunni Dawate Islami ("we", "us") collects, uses and protects information when you use our website and mobile application. We are committed to protecting your privacy and using any information you share responsibly.',
+      'This Privacy Policy explains how Learning Quran ("we", "us") collects, uses and protects information when you use our website and mobile application. We are committed to protecting your privacy and using any information you share responsibly.',
       'This is a placeholder policy and will be finalized by the organization before launch, in consultation with legal advisors.',
     ],
   },
@@ -56,7 +56,7 @@ const sections = [
 export default function PrivacyPolicy() {
   useSEO({
     title: 'Privacy Policy',
-    description: 'How Sunni Dawate Islami collects, uses and protects your information.',
+    description: 'How Learning Quran collects, uses and protects your information.',
   });
 
   return (

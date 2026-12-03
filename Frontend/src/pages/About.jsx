@@ -109,7 +109,7 @@ export default function About() {
   useSEO({
     title: "About Us",
     description:
-      "Learn about Sunni Dawate Islami, including our mission, vision, values and leadership.",
+      "Learn about Learning Quran, including our mission, vision, values and leadership.",
   });
 
   const [sections, setSections] = useState({
@@ -212,7 +212,7 @@ export default function About() {
       ====================================================== */}
 
       <PageHeader
-        title="About Sunni Dawate Islami"
+        title="About Learning Quran"
         description="Learn about our mission, vision, values and leadership."
       >
         <Breadcrumb
@@ -289,7 +289,7 @@ export default function About() {
               <Reveal>
                 <SectionHeading
                   eyebrow="Who We Are"
-                  title={about.title || "Sunni Dawate Islami"}
+                  title={about.title || "Learning Quran"}
                   description={
                     about.subtitle ||
                     "An Islamic organisation working to make authentic Islamic knowledge accessible through education, worship, community and service."
@@ -305,7 +305,7 @@ export default function About() {
                   />
                 ) : (
                   <p className="mt-5 leading-relaxed text-muted">
-                    Sunni Dawate Islami is committed to Islamic learning and the
+                    Learning Quran is committed to Islamic learning and the
                     promotion of Quran and Sunnah through its educational and
                     community activities.
                   </p>
@@ -705,7 +705,7 @@ export default function About() {
 
                   <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-white/60">
                     Explore Islamic knowledge, visit a centre or get in touch
-                    with Sunni Dawate Islami.
+                    with Learning Quran.
                   </p>
 
                   <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">

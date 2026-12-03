@@ -39,7 +39,7 @@ export default function Contact() {
   useSEO({
     title: 'Contact',
     description:
-      'Get in touch with Sunni Dawate Islami — questions about programs, centers, events or partnerships.',
+      'Get in touch with Learning Quran — questions about programs, centers, events or partnerships.',
   });
 
   const { toast } = useToast();

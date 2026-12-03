@@ -38,7 +38,7 @@ export function HomeHero() {
           <Reveal delay={200}>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">
               Discover the Quran, authentic Islamic knowledge, lectures, events and community
-              resources through Sunni Dawate Islami — a trusted path to learning, worship and
+              resources through Learning Quran — a trusted path to learning, worship and
               service.
             </p>
           </Reveal>

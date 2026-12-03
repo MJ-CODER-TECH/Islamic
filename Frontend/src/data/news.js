@@ -17,7 +17,7 @@ export const articles = [
     excerpt:
       'This year\'s Ramadan program expands to every center, with daily iftar, taraweeh prayers led by visiting qurra, and a new children\'s Quran circle track.',
     content: [
-      'We are pleased to announce the complete Ramadan 2027 program across all Sunni Dawate Islami centers. Building on last year\'s participation, this year\'s program has been expanded to serve more families than ever before.',
+      'We are pleased to announce the complete Ramadan 2027 program across all Learning Quran centers. Building on last year\'s participation, this year\'s program has been expanded to serve more families than ever before.',
       'Daily iftar will be served at every center, with a dedicated team of volunteers preparing fresh meals each evening. Taraweeh prayers will be led by a rotating roster of visiting qurra, with the complete Quran recited over the month at the main center.',
       'New this year is a structured children\'s Quran circle, running each evening after Maghrib for one hour. The circle includes memorization games, short stories and a rewards chart to keep young hearts attached to the Quran.',
       'The full prayer timetable, volunteer signup form and iftar sponsorship details will be published through the app and at every center. We ask Allah to make this Ramadan a means of mercy and benefit for the whole community.',
@@ -61,7 +61,7 @@ export const articles = [
   {
     id: 'app-reaches-50k',
     slug: 'app-reaches-50k',
-    title: 'The Sunni Dawate Islami App Reaches a New Milestone',
+    title: 'The Learning Quran App Reaches a New Milestone',
     category: 'Organization',
     author: 'Editorial Team',
     date: '2026-05-15',
@@ -70,7 +70,7 @@ export const articles = [
     excerpt:
       'The official app has reached a new milestone of active users, with offline Quran and prayer times among the most used features.',
     content: [
-      'We are grateful to Allah that the official Sunni Dawate Islami app continues to grow, now serving tens of thousands of active users across multiple countries.',
+      'We are grateful to Allah that the official Learning Quran app continues to grow, now serving tens of thousands of active users across multiple countries.',
       'The most-used features this year have been the offline Quran reader, prayer time notifications, and lecture library — together accessed more than a million times.',
       'The next release will introduce a fully redesigned Quran reader and a personal learning tracker. Feedback is always welcome through the app\'s contact form.',
     ],
@@ -137,7 +137,7 @@ export const articles = [
     readTime: '2 min read',
     featured: false,
     excerpt:
-      'We are pleased to launch the new Sunni Dawate Islami website — a single platform for the Quran, lectures, events and community services.',
+      'We are pleased to launch the new Learning Quran website — a single platform for the Quran, lectures, events and community services.',
     content: [
       'Alhamdulillah, we are pleased to launch our new official website. It brings together the Quran, our lecture library, events, news and centers in one clean, accessible platform.',
       'Every page has been designed with care for readability, accessibility and speed — including full support for Arabic typography and a reading experience that works on any device.',

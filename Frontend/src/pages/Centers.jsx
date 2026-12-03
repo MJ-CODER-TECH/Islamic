@@ -277,7 +277,7 @@ function CenterMap({ centers = [] }) {
 
       const marker = L.marker(position);
 
-      const name = center?.name || "SDI Center";
+      const name = center?.name || "Learning Quran Center";
 
       const city = center?.city || "";
 
@@ -436,7 +436,7 @@ function CenterMap({ centers = [] }) {
       <div
         ref={mapElementRef}
         className="h-full min-h-[420px] w-full"
-        aria-label="Interactive map showing Sunni Dawate Islami centers"
+        aria-label="Interactive map showing Learning Quran centers"
       />
 
       {!mapReady && !mapError && (
@@ -507,7 +507,7 @@ export default function Centers() {
   useSEO({
     title: "Centers",
     description:
-      "Find a Sunni Dawate Islami community center near you — prayer halls, Quran schools, lectures and community services.",
+      "Find a Learning Quran community center near you — prayer halls, Quran schools, lectures and community services.",
   });
 
   const [city, setCity] = useState("All Cities");
@@ -575,7 +575,7 @@ export default function Centers() {
                   </div>
 
                   <p className="mt-1 text-sm text-muted">
-                    Explore SDI centers on the map and select a marker for more
+                    Explore Learning Quran centers on the map and select a marker for more
                     details.
                   </p>
                 </div>
@@ -719,7 +719,7 @@ export default function Centers() {
 
           <div className="mt-8 flex items-center justify-center gap-2 text-center text-xs text-muted">
             <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-            Center locations and contact details are served from the SDI centers
+            Center locations and contact details are served from the Learning Quran centers
             database.
           </div>
         </div>

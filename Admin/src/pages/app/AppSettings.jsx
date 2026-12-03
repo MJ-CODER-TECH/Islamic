@@ -284,7 +284,7 @@ export function AppSettings() {
               <h3 className="text-sm font-semibold text-slate-900">Android</h3>
 
               <p className="mt-1 text-xs text-slate-500">
-                Official Google Play Store listing for the Sunni Dawate Islami
+                Official Google Play Store listing for the Learning Quran
                 mobile application.
               </p>
             </div>
@@ -300,7 +300,7 @@ export function AppSettings() {
               <h3 className="text-sm font-semibold text-slate-900">Apple</h3>
 
               <p className="mt-1 text-xs text-slate-500">
-                Official Apple App Store listing for the Sunni Dawate Islami
+                Official Apple App Store listing for the Learning Quran
                 mobile application.
               </p>
             </div>

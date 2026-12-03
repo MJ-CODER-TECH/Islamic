@@ -21,7 +21,7 @@ export function AdminLayout() {
           <Outlet />
         </main>
         <footer className="border-t border-slate-200/70 px-5 py-4 text-center text-[11px] text-slate-400">
-          Sunni Dawate Islami Admin Panel · Content published here is distributed to the website and mobile app
+          Learning Quran Admin Panel · Content published here is distributed to the website and mobile app
           through the backend REST API.
         </footer>
       </div>

@@ -33,7 +33,7 @@ export default function Lectures() {
   useSEO({
     title: "Lectures",
     description:
-      "Listen to tafsir, seerah, fiqh and spiritual lectures from Sunni Dawate Islami — with a full audio player and playlist.",
+      "Listen to tafsir, seerah, fiqh and spiritual lectures from Learning Quran — with a full audio player and playlist.",
   });
 
   const { data: lectures, loading, error } = useAsync(() => getLectures(), []);
